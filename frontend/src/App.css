@@ -1,0 +1,41 @@
+.auth-wrapper {
+  min-height: calc(100vh - 120px);
+}
+
+.avatar-placeholder {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #e9ecef;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #495057;
+}
+
+.avatar-placeholder.large {
+  width: 72px;
+  height: 72px;
+  font-size: 24px;
+}
+
+.detail-tile {
+  border: 1px solid #e9ecef;
+  border-radius: 10px;
+  padding: 14px 16px;
+  background: #f9fafb;
+}
+
+.detail-tile .label {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #6c757d;
+  font-size: 12px;
+}
+
+.detail-tile .value {
+  font-size: 16px;
+  font-weight: 600;
+  color: #212529;
+}
